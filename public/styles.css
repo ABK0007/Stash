@@ -3,13 +3,17 @@
   margin: 0;
   box-sizing: border-box;
 }
+
 html {
   font-family: "Montserrat", sans-serif;
+  overflow-x: hidden;
 }
+
 body {
   background: #eee;
   background-image: url("https://transparenttextures.com/patterns/black-thread-light.png");
   padding: 0 16px;
+  overflow-x: hidden;
 }
 
 header {
@@ -36,6 +40,7 @@ footer {
 footer p {
   color: #ccc;
 }
+
 .note {
   background: #fff;
   border-radius: 7px;
@@ -45,10 +50,12 @@ footer p {
   margin: 16px;
   float: left;
 }
+
 .note h1 {
   font-size: 1.1em;
   margin-bottom: 6px;
 }
+
 .note p {
   font-size: 1.1em;
   margin-bottom: 10px;
@@ -71,13 +78,15 @@ footer p {
 
 form {
   position: relative;
-  width: 480px;
+  width: 100%;
+  max-width: 480px;
   margin: 30px auto 20px auto;
   background: #fff;
   padding: 15px;
   border-radius: 7px;
   box-shadow: 0 1px 5px rgb(138, 137, 137);
 }
+
 form input,
 form textarea {
   width: 100%;
@@ -88,6 +97,7 @@ form textarea {
   font-family: inherit;
   resize: none;
 }
+
 form button {
   position: absolute;
   right: 18px;
@@ -120,4 +130,39 @@ form .MuiFab-root:hover {
   background: #bdbdbd;
 }
 
+@media (max-width: 768px) {
+  body {
+    padding: 0 12px;
+  }
 
+  header {
+    margin: 0 -12px;
+    padding: 14px 16px;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  form {
+    margin: 20px auto 16px auto;
+    padding: 12px;
+  }
+
+  form input,
+  form textarea {
+    font-size: 1rem;
+  }
+
+  .note {
+    float: none;
+    width: 100%;
+    margin: 12px 0;
+  }
+
+  footer {
+    position: static;
+    height: auto;
+    margin: 18px 0 12px;
+  }
+}
