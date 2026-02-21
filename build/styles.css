@@ -18,7 +18,8 @@ body {
 
 header {
   background-color: mediumturquoise;
-  margin: auto -16px;
+  margin: 0 -16px;
+  width: calc(100% + 32px);
   padding: 16px 32px;
   box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.3);
 }
@@ -137,6 +138,7 @@ form .MuiFab-root:hover {
 
   header {
     margin: 0 -12px;
+    width: calc(100% + 24px);
     padding: 14px 16px;
   }
 
@@ -166,3 +168,4 @@ form .MuiFab-root:hover {
     margin: 18px 0 12px;
   }
 }
+
